@@ -1,3 +1,17 @@
+- title: "Calibration improves estimation of linkage disequilibrium on low sample sizes"
+  authors: "Bercovich, U.; Wiuf, C.; Albrechtsen, A."
+  link:
+    url: https://doi.org/10.1093/g3journal/jkag239
+    display: "G3: Genes, Genomes, Genetics, jkag239 (2026)"
+  highlight: 0
+
+- title: "From forests to deserts: Sequencing of the giant forest hog completes the genomic history of the African suids"
+  authors: "Ciucani, M.M.; Aninta, S.G.; Gomes Martins, N.F.; Duchêne, D.A.; Wang, X.; Lazagabaster, I.A.; Liu, X.; Stæger, F.F.; Schubert, M.; Bøggild, T.; He, S.; Li, Z.; Reyna, R.; Meijaard, E.; Butynski, T.M.; Muwanika, V.B.; Masembe, C.; Dufour, S.; Gaubert, P.; Siegismund, H.R.; Moltke, I.; Albrechtsen, A.; Heller, R."
+  link:
+    url: https://doi.org/10.1016/j.isci.2026.117121
+    display: "iScience 29(9), 117121 (2026)"
+  highlight: 0
+
 - title: "Flexible read-aware genotype imputation from sequence using biobank sized reference panels"
   name: QUILT2
   image: quilt2.png
