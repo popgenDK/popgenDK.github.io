@@ -1,3 +1,10 @@
+- title: "Lipid Polygenic Risk Score Performance Across Populations: From Demographics to Clinical Implications"
+  authors: "Cai, Y.; Wang, Z.; Kim, M.; ... Stæger, F.F.; ... Albrechtsen, A.; ... Moltke, I.; et al."
+  link:
+    url: https://doi.org/10.1161/JAHA.126.050719
+    display: "Journal of the American Heart Association, e050719 (2026)"
+  highlight: 0
+
 - title: "Calibration improves estimation of linkage disequilibrium on low sample sizes"
   authors: "Bercovich, U.; Wiuf, C.; Albrechtsen, A."
   link:
@@ -396,6 +403,13 @@
     display: "JEM(2022)"
   highlight: 0
   abstract: "Type I interferons (IFN-I) play a critical role in human antiviral immunity, as demonstrated by the exceptionally rare deleterious variants of IFNAR1 or IFNAR2. We investigated five children from Greenland, Canada, and Alaska presenting with viral diseases, including life-threatening COVID-19 or influenza, in addition to meningoencephalitis and/or hemophagocytic lymphohistiocytosis following live-attenuated viral vaccination. The affected individuals bore the same homozygous IFNAR2 c.157T>C, p.Ser53Pro missense variant. Although absent from reference databases, p.Ser53Pro occurred with a minor allele frequency of 0.034 in their Inuit ancestry. The serine to proline substitution prevented cell surface expression of IFNAR2 protein, small amounts of which persisted intracellularly in an aberrantly glycosylated state. Cells exclusively expressing the p.Ser53Pro variant lacked responses to recombinant IFN-I and displayed heightened vulnerability to multiple viruses in vitro—a phenotype rescued by wild-type IFNAR2 complementation. This novel form of autosomal recessive IFNAR2 deficiency reinforces the essential role of IFN-I in viral immunity. Further studies are warranted to assess the need for population screening. "
+
+- title: "How robust are cross-population signatures of polygenic adaptation in humans?"
+  authors: "Refoyo-Martínez, A.; Liu, S.; Jørgensen, A.M.; Jin, X.; Albrechtsen, A.; Martin, A.R.; Racimo, F."
+  link:
+    url: https://doi.org/10.24072/pcjournal.35
+    display: "Peer Community Journal 1, e22 (2021)"
+  highlight: 0
 
 - title: "A large-scale genome-wide gene expression analysis in peripheral blood identifies very few differentially expressed genes related to antidepressant treatment and response in patients with major depressive disorder"
   image: generic.jpeg
