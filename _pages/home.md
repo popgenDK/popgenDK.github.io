@@ -54,6 +54,5 @@ Our group develops statistical and computational methods for analysis of genomic
 
 <figure class="fourth">
   <img src="{{ '/images/logopic/KUlogo.jpg' | relative_url }}" style="width: 120px" alt="University of Copenhagen">
-  <img src="{{ '/images/logopic/DFF_Logo.png' | relative_url }}" style="width: 120px" alt="Independent Research Fund Denmark">
   <img src="{{ '/images/logopic/novo_fundation_logo.jpg' | relative_url }}" style="width: 120px" alt="Novo Nordisk Foundation">
 </figure>

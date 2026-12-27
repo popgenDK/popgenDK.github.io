@@ -54,7 +54,7 @@ admixture, relatedness, site-frequency spectra and association statistics from l
 [QUILT2](https://github.com/rwdavies/QUILT) performs scalable, read-aware genotype imputation
 using biobank-sized reference panels and supports short reads, long reads, linked reads, ancient
 DNA and cell-free DNA. Other tools developed by the group include
-[ANGSD](http://www.popgen.dk/angsd/), [PCAngsd](https://github.com/Rosemeis/pcangsd),
+[ANGSD](https://angsd.github.io/angsd/), [PCAngsd](https://github.com/Rosemeis/pcangsd),
 [NGSadmix](http://www.popgen.dk/software/index.php/NgsAdmix) and
 [winSFS](https://github.com/malthesr/winsfs).
 
